@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="ru" class="no-js" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ЧипДоктор — учебный сайт мастерской в Санкт-Петербурге. Интерактивная диагностика смартфонов, планшетов и ноутбуков.">
+  <meta name="theme-color" content="#18181c">
+  <title>ЧипДоктор — ремонт техники в Санкт-Петербурге</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-chip" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3m-10-6v6m-3-3h6"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 5.5h4m-3 13h2"/></g></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round"><path d="M5 16V6a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v10m-14 0-3 3h20l-3-3Z"/><path d="M10 17h4"/></g></symbol>
+    <symbol id="i-tablet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"><rect x="3.5" y="2.5" width="17" height="19" rx="2.5"/><path d="M11 18.5h2"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5m-9.5-12v5M8 10.5h5"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15a8.6 8.6 0 0 1-11-11 8.7 8.7 0 1 0 11 11Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></g></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path fill="currentColor" d="m20.6 4.1-17 6.6c-1.2.5-1.2 1.1-.2 1.4l4.4 1.4 9.9-6.2c.5-.3.9-.1.5.2l-8 7.3-.3 4.4c.5 0 .7-.2 1-.5l2.1-2 4.4 3.2c.8.4 1.4.2 1.6-.7l2.9-13.7c.3-1.2-.5-1.7-1.3-1.4Z"/></symbol>
+    <symbol id="i-vk" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 18.2c-7.5 0-11.1-5.2-11.3-13.1h3.8c.1 5.8 2.6 8.3 4.6 8.8V5.1h3.5v5c2-.2 4-2.5 4.7-5H22c-.6 3.1-2.8 5.4-4.4 6.4 1.6.8 4.1 2.7 5.1 6.7h-3.8c-.8-2.4-2.7-4.2-5.1-4.5v4.5Z"/></symbol>
+  </svg>
+
+  <!-- Верхняя панель, якорное меню и индикатор прокрутки. -->
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="#home">
+        <span class="brand-mark"><svg aria-hidden="true"><use href="#i-chip"/></svg></span>
+        <span>Чип<span class="brand-accent">Доктор</span></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Основное меню">
+        <a href="#home" aria-current="location">Главная</a>
+        <a href="#diagnostics">Диагностика</a>
+        <a href="#gallery">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-end">
+        <div class="battery" role="progressbar" aria-label="Прокрутка страницы" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <svg width="26" height="14" viewBox="0 0 28 15" aria-hidden="true">
+            <rect x="1" y="2" width="23" height="11" rx="2" fill="none" stroke="currentColor"/>
+            <path d="M26 5v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <rect id="battery-fill" x="3.5" y="4.5" width="0" height="6" rx="1"/>
+          </svg>
+          <span id="battery-text" aria-hidden="true">0%</span>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Включить светлую тему" hidden>
+          <svg aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню" hidden><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Первый экран и порядок работы мастерской. -->
+    <section class="home" id="home" aria-labelledby="home-title">
+      <div class="shell">
+        <div class="hero">
+          <div class="hero-copy">
+            <h1 id="home-title">Мастерская <em>ЧипДоктор</em></h1>
+            <p class="hero-description">Ремонт смартфонов, планшетов и ноутбуков в Санкт-Петербурге.</p>
+            <nav class="device-picker" aria-label="Начать диагностику">
+              <a class="device-card device-phone" href="#diagnostics" data-device-link="phone"><svg aria-hidden="true"><use href="#i-phone"/></svg> Смартфон</a>
+              <a class="device-card device-tablet" href="#diagnostics" data-device-link="tablet"><svg aria-hidden="true"><use href="#i-tablet"/></svg> Планшет</a>
+              <a class="device-card device-laptop" href="#diagnostics" data-device-link="laptop"><svg aria-hidden="true"><use href="#i-laptop"/></svg> Ноутбук</a>
+            </nav>
+          </div>
+        </div>
+        <div class="workflow">
+          <div>
+            <h2>Как проходит ремонт</h2>
+            <p>В «ЧипДокторе» сначала выясняем причину поломки. Один и тот же симптом может быть связан с разными деталями, поэтому проверяем устройство целиком. После диагностики объясняем, какая работа нужна, сколько она стоит и когда можно забрать технику. Если в процессе обнаружится дополнительная неисправность, согласуем с вами новый срок и цену до продолжения ремонта.</p>
+          </div>
+          <ol class="workflow-list">
+            <li><strong>Приносите устройство</strong><span>Расскажите, когда появилась проблема.</span></li>
+            <li><strong>Согласуем стоимость</strong><span>Проверим технику и объясним, что нужно сделать.</span></li>
+            <li><strong>Чиним и проверяем</strong><span>Перед выдачей убедимся, что проблема устранена.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Калькулятор и адаптивная схема телефона. -->
+    <section class="section diagnostics" id="diagnostics" aria-labelledby="diagnostics-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="diagnostics-title">Что вышло из строя?</h2>
+          <p>Выберите устройство и симптом. Подскажем возможную причину, срок и примерную стоимость ремонта.</p>
+        </div>
+        <div class="diagnostics-grid">
+          <article class="panel quiz" aria-labelledby="quiz-title">
+            <h3 id="quiz-title">Оценка ремонта</h3>
+            <div id="quiz-interactive" hidden>
+              <div class="quiz-progress">
+                <span id="quiz-step">Шаг 1 из 3</span>
+                <span class="quiz-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+              </div>
+              <form id="quiz-form">
+                <fieldset id="quiz-fields" aria-labelledby="quiz-question">
+                  <legend id="quiz-question" tabindex="-1">Какое устройство сломалось?</legend>
+                  <div id="quiz-options" class="quiz-options"></div>
+                </fieldset>
+                <div id="quiz-result" hidden>
+                  <h4 id="quiz-result-title" tabindex="-1"></h4>
+                  <p class="estimate-label">Что проверим</p>
+                  <p id="quiz-result-check"></p>
+                  <div class="estimate" id="quiz-estimate" hidden>
+                    <p class="estimate-service"><strong id="quiz-service"></strong></p>
+                    <dl class="estimate-values">
+                      <div><dt>Стоимость этой работы</dt><dd id="quiz-price"></dd></div>
+                      <div><dt>Срок при наличии детали</dt><dd id="quiz-time"></dd></div>
+                    </dl>
+                    <p class="estimate-note">Итог зависит от модели, цены запчасти и результатов диагностики.</p>
+                  </div>
+                  <p class="estimate" id="quiz-unpriced" hidden>Цену и срок можно оценить после диагностики.</p>
+                </div>
+                <div class="quiz-actions">
+                  <button class="button button-primary" id="quiz-next" type="submit">Продолжить</button>
+                  <button class="button button-text" id="quiz-back" type="button" hidden>Назад</button>
+                  <a class="button button-primary" id="quiz-apply" href="#contacts" hidden>Перенести данные в заявку</a>
+                  <button class="button button-text" id="quiz-reset" type="button" hidden>Начать заново</button>
+                </div>
+              </form>
+            </div>
+            <noscript><p>Для интерактивной оценки включите JavaScript. Описание поломки можно подготовить в разделе контактов.</p></noscript>
+          </article>
+
+          <article class="panel schematic" aria-labelledby="schematic-title">
+            <h3 id="schematic-title">Схема смартфона</h3>
+            <p class="panel-hint">Выберите деталь на схеме или в списке.</p>
+            <svg class="device-diagram" viewBox="0 0 440 250" aria-hidden="true" focusable="false">
+              <defs>
+                <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".65" fill="#565365"/></pattern>
+                <linearGradient id="device-metal" x2="0" y2="1">
+                  <stop stop-color="#6b657d"/><stop offset=".48" stop-color="#423d52"/><stop offset="1" stop-color="#2d283a"/>
+                </linearGradient>
+                <linearGradient id="device-display" x2=".95" y2="1">
+                  <stop stop-color="#2a2637"/><stop offset=".55" stop-color="#3f3852"/><stop offset="1" stop-color="#1e1b27"/>
+                </linearGradient>
+                <linearGradient id="device-cell" x2=".95" y2="1">
+                  <stop stop-color="#595369"/><stop offset="1" stop-color="#353045"/>
+                </linearGradient>
+                <pattern id="laptop-keys" x="28" y="149" width="10" height="5.6" patternUnits="userSpaceOnUse">
+                  <rect x="1" y="1" width="7.5" height="3.7" rx=".7" fill="#9891ab"/>
+                </pattern>
+              </defs>
+              <rect x="1" y="1" width="438" height="248" rx="12" fill="url(#grid)" stroke="#2f2a3d"/>
+              <g data-diagram="phone">
+                <g class="part" data-part="screen" data-label="Экран" data-selected>
+                  <rect class="part-shape" x="61" y="24" width="109" height="196" rx="19" fill="url(#device-metal)"/>
+                  <rect x="67" y="30" width="97" height="184" rx="14" fill="url(#device-display)" stroke="#7f7795"/>
+                  <path d="M68 177c30-36 49-37 96-116v32c-39 64-67 82-91 111Z" fill="#6c608d" opacity=".34"/>
+                  <rect x="102" y="37" width="27" height="6" rx="3" fill="#16131d"/>
+                  <text x="115.5" y="129" text-anchor="middle">Экран</text>
+                </g>
+                <rect x="203" y="24" width="109" height="196" rx="19" fill="url(#device-metal)" stroke="#b0aac0"/>
+                <rect x="209" y="30" width="97" height="184" rx="14" fill="#1d1a25" stroke="#77718a"/>
+                <g class="part" data-part="camera" data-label="Камера">
+                  <rect class="part-shape" x="263" y="39" width="34" height="29" rx="7" fill="#393544"/>
+                  <circle cx="280" cy="53.5" r="9" fill="#191720" stroke="#9a92b1"/>
+                  <circle cx="278" cy="52" r="3" fill="#7f74a0"/>
+                  <path class="part-leader" d="M298 54h44"/>
+                  <text x="351" y="59">Камера</text>
+                </g>
+                <g class="part" data-part="board" data-label="Плата">
+                  <path class="part-shape" d="M220 41h36v34h41v28h-77Z" fill="#403953" stroke-linejoin="round"/>
+                  <rect x="226" y="78" width="24" height="17" rx="2" fill="#1c1925" stroke="#9990b1"/>
+                  <path d="M227 49h22m-10 0v19m18 15h31m-31 10h31" fill="none" stroke="#958cae"/>
+                  <path class="part-leader" d="M297 89h45"/>
+                  <text x="351" y="94">Плата</text>
+                </g>
+                <g class="part" data-part="battery" data-label="Батарея">
+                  <rect class="part-shape" x="220" y="110" width="77" height="80" rx="7" fill="url(#device-cell)"/>
+                  <path d="m259 134-11 17h8l-3 15 13-21h-9Z" fill="#c6c2d1"/>
+                  <path class="part-leader" d="M297 150h45"/>
+                  <text x="351" y="155">Батарея</text>
+                </g>
+                <g class="part" data-part="port" data-label="Разъём зарядки">
+                  <rect class="part-shape" x="220" y="197" width="77" height="11" rx="3.5" fill="#3f3853"/>
+                  <rect x="246" y="200" width="24" height="5" rx="2.5" fill="#14111a" stroke="#9791a9"/>
+                  <path class="part-leader" d="M297 202h45"/>
+                  <text x="351" y="207">Разъём</text>
+                </g>
+              </g>
+              <!-- Планшет: дисплей и условный разрез одного корпуса. -->
+              <g data-diagram="tablet" hidden>
+                <rect x="28" y="46" width="291" height="174" rx="19" fill="#16141b" opacity=".8"/>
+                <rect x="24" y="39" width="291" height="174" rx="19" fill="url(#device-metal)" stroke="#b0aac0"/>
+                <rect x="31" y="46" width="277" height="160" rx="14" fill="#1d1a25" stroke="#77718a"/>
+                <path d="M56 37h30m7 0h17" stroke="#938ba8" stroke-width="2.5" stroke-linecap="round"/>
+                <g class="part" data-part="screen" data-label="Экран">
+                  <path class="part-shape" d="M178 49H47a13 13 0 0 0-13 13v128a13 13 0 0 0 13 13h131Z" fill="url(#device-display)"/>
+                  <path d="M35 165c45-64 75-36 143-112v28C139 139 81 140 41 194Z" fill="#6c608d" opacity=".58"/>
+                  <path d="M35 142c64-56 103-40 143-93v14C120 110 75 119 35 159Z" fill="#a69dbd" opacity=".75"/>
+                  <circle cx="40" cy="126" r="2" fill="#a7a0bc"/>
+                  <text x="105" y="135" text-anchor="middle">Экран</text>
+                </g>
+                <path d="M181 54v145" stroke="#9b94ae" stroke-dasharray="3 4"/>
+                <g class="part" data-part="camera" data-label="Камера">
+                  <rect class="part-shape" x="266" y="53" width="30" height="21" rx="5" fill="#393544"/>
+                  <circle cx="285" cy="63.5" r="6.4" fill="#191720" stroke="#9a92b1"/>
+                  <circle cx="284" cy="62.5" r="2.5" fill="#7f74a0"/>
+                  <path class="part-leader" d="M297 63h34l13-10h8"/>
+                  <text x="359" y="58">Камера</text>
+                </g>
+                <g class="part" data-part="board" data-label="Плата">
+                  <path class="part-shape" d="M198 58h61v23h36v29h-97a6 6 0 0 1-6-6V64a6 6 0 0 1 6-6Z" fill="#403953"/>
+                  <path d="M199 68h36m-36 32h86m-29-12h29v10m-80-30v15m42 5v10" fill="none" stroke="#958cae"/>
+                  <rect x="218" y="75" width="29" height="19" rx="2" fill="#1c1925" stroke="#9990b1"/>
+                  <path class="part-leader" d="M296 93h38l10 4h8"/>
+                  <text x="359" y="102">Плата</text>
+                </g>
+                <g class="part" data-part="battery" data-label="Батарея">
+                  <rect class="part-shape" x="190" y="119" width="107" height="68" rx="6" fill="url(#device-cell)"/>
+                  <path d="M243 126v54" stroke="#605878" stroke-dasharray="2 3"/>
+                  <path d="m246 139-9 13h7l-4 12 13-16h-9Z" fill="#c6c2d1"/>
+                  <path class="part-leader" d="M297 150h34l13-6h8"/>
+                  <text x="359" y="149">Батарея</text>
+                </g>
+                <g class="part" data-part="port" data-label="Разъём зарядки">
+                  <rect class="part-shape" x="248" y="193" width="40" height="12" rx="3" fill="#3f3853"/>
+                  <rect x="255" y="196" width="26" height="5" rx="2.5" fill="#14111a" stroke="#9791a9"/>
+                  <path class="part-leader" d="M288 199h50l7-9h7"/>
+                  <text x="359" y="195">Разъём</text>
+                </g>
+              </g>
+              <!-- Ноутбук: внешний вид слева, схема под нижней крышкой справа. -->
+              <g data-diagram="laptop" hidden>
+                <path d="M211 23v206" stroke="#847d98" stroke-dasharray="3 5"/>
+                <text class="diagram-caption" x="104" y="220" text-anchor="middle">Внешний вид</text>
+                <text class="diagram-caption" x="325" y="220" text-anchor="middle">Под нижней крышкой</text>
+                <g class="part" data-part="screen" data-label="Экран">
+                  <rect class="part-shape" x="29" y="40" width="159" height="103" rx="8" fill="url(#device-metal)"/>
+                  <rect x="35" y="48" width="147" height="87" rx="4" fill="url(#device-display)"/>
+                  <path d="M35 118c55-43 76-5 147-68v22c-57 48-105 27-147 60Z" fill="#736797" opacity=".65"/>
+                  <path d="M35 123c54-21 101-10 147-53v12c-63 49-93 32-147 52Z" fill="#aaa3c0" opacity=".7"/>
+                  <circle cx="109" cy="44" r="1.3" fill="#d5d1e0"/>
+                  <text x="108" y="97" text-anchor="middle">Экран</text>
+                </g>
+                <g pointer-events="none">
+                  <path d="M7 187h194v6a4 4 0 0 1-4 4H12a5 5 0 0 1-5-5Z" fill="#2b2639" stroke="#8b83a3"/>
+                  <path d="M29 142h159l13 45H7Z" fill="url(#device-metal)" stroke="#8b83a3" stroke-linejoin="round"/>
+                  <path d="M87 190h36" stroke="#847d98" stroke-linecap="round"/>
+                </g>
+                <g class="part" data-part="keyboard" data-label="Клавиатура">
+                  <path class="part-shape" d="M35 148h146l6 19H26Z" fill="#1c1925"/>
+                  <path d="M35 149h146l5.5 17H27Z" fill="url(#laptop-keys)"/>
+                </g>
+                <g class="part" data-part="trackpad" data-label="Трекпад">
+                  <path class="part-shape" d="M83 171h54l4 10H80Z" fill="#494359" stroke-linejoin="round"/>
+                </g>
+                <rect x="224" y="49" width="202" height="152" rx="12" fill="url(#device-metal)" stroke="#a6a0b9"/>
+                <rect x="230" y="55" width="190" height="140" rx="8" fill="#1a1722" stroke="#77718a"/>
+                <circle cx="234" cy="59" r="1.4" fill="#9e99ad"/><circle cx="416" cy="59" r="1.4" fill="#9e99ad"/>
+                <circle cx="234" cy="191" r="1.4" fill="#9e99ad"/><circle cx="416" cy="191" r="1.4" fill="#9e99ad"/>
+                <g class="part" data-part="cooling" data-label="Охлаждение">
+                  <path class="part-shape" d="M265 64a22 22 0 1 0 20 31l33-14h68v-8h-69l-31 13a22 22 0 0 0-21-22Z" fill="#554c70"/>
+                  <circle cx="265" cy="86" r="17" fill="#1d1a25" stroke="#aaa4bd"/>
+                  <path d="M265 71v30m-15-15h30m-26-11 22 22m-22 0 22-22" stroke="#7e7596" stroke-width="1.2"/>
+                  <circle cx="265" cy="86" r="3" fill="#aba5bb"/>
+                  <path class="part-leader" d="M259 65v-23l-5-7"/>
+                  <text x="227" y="30">Кулер</text>
+                </g>
+                <g class="part" data-part="board" data-label="Плата">
+                  <path class="part-shape" d="M313 97h81v37h-92v-30Z" fill="#423b56"/>
+                  <path d="M314 104h73m-69 0v19h19m43-17h11v10" fill="none" stroke="#a49eb4"/>
+                  <rect x="320" y="107" width="18" height="13" rx="2" fill="#1f1c29" stroke="#9991b0"/>
+                  <text x="346" y="129">Плата</text>
+                </g>
+                <g class="part" data-part="storage" data-label="Накопитель">
+                  <rect class="part-shape" x="241" y="115" width="55" height="18" rx="4" fill="#554b6f"/>
+                  <path d="M249 119v10m39-10v10" stroke="#ada7be"/>
+                  <text x="256" y="129">SSD</text>
+                </g>
+                <g class="part" data-part="battery" data-label="Батарея">
+                  <rect class="part-shape" x="241" y="143" width="166" height="42" rx="6" fill="url(#device-cell)"/>
+                  <path d="M280 149v30m88-30v30" stroke="#7e7793" stroke-dasharray="2 3"/>
+                  <text x="325" y="170" text-anchor="middle">Батарея</text>
+                </g>
+                <g class="part" data-part="port" data-label="Разъём зарядки">
+                  <rect class="part-shape" x="400" y="67" width="23" height="18" rx="4" fill="#3f3853"/>
+                  <path d="M411 74h7" stroke="#cac6d6" stroke-width="2.5" stroke-linecap="round"/>
+                  <path class="part-leader" d="M411 67V43l-7-8"/>
+                  <text x="357" y="30">Питание</text>
+                </g>
+                <g class="part" data-part="dataPort" data-label="Разъём USB или HDMI">
+                  <rect class="part-shape" x="402" y="112" width="21" height="22" rx="3" fill="#3f3853"/>
+                  <path d="M408 118h10v10h-10Z" fill="#1f1c29" stroke="#a6a0b9"/>
+                  <path d="M411 120v6m4-6v6" stroke="#a6a0b9"/>
+                  <text x="415" y="106" text-anchor="middle">USB</text>
+                </g>
+              </g>
+            </svg>
+            <div class="part-control" hidden>
+              <label for="part-select">Деталь</label>
+              <select id="part-select">
+                <option value="screen">Экран</option>
+                <option value="battery">Батарея</option>
+                <option value="board">Плата</option>
+                <option value="camera">Камера</option>
+                <option value="port">Разъём зарядки</option>
+              </select>
+            </div>
+            <div class="part-info" aria-live="polite">
+              <div><span class="visually-hidden" id="part-name">Экран</span><p id="part-description">Замена дисплейного модуля.</p></div>
+              <strong id="part-price">от 3 500 ₽</strong>
+            </div>
+          </article>
+        </div>
+        <p class="demo-note">Цены и сроки условные. Учебный проект.</p>
+      </div>
+    </section>
+
+    <!-- Примеры услуг с иллюстрациями и переходом к оценке. -->
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="gallery-title">Частые поломки смартфонов</h2>
+        </div>
+        <div class="gallery">
+          <figure class="gallery-item">
+            <a class="gallery-link" href="img/tools.svg" data-caption="Инструменты для разборки" aria-label="Увеличить изображение: инструменты для разборки">
+              <img src="img/tools.svg" alt="Линейный рисунок отвёртки, пинцета и лотка для винтов" width="480" height="320" loading="lazy">
+              <span class="gallery-zoom"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span>
+            </a>
+            <figcaption>
+              <h3>Не заряжается</h3>
+              <p>Проверка кабеля и разъёма</p>
+              <a class="service-link" href="#diagnostics" data-device-link="phone" data-symptom-link="charging" aria-label="Оценить ремонт смартфона: не заряжается">Оценить ремонт</a>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <a class="gallery-link" href="img/open-device.svg" data-caption="Разборка смартфона" aria-label="Увеличить изображение: разборка смартфона">
+              <img src="img/open-device.svg" alt="Линейный рисунок снятого экрана и открытого корпуса смартфона" width="480" height="320" loading="lazy">
+              <span class="gallery-zoom"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span>
+            </a>
+            <figcaption>
+              <h3>Разбит экран</h3>
+              <p>Проверка сенсора и дисплея</p>
+              <a class="service-link" href="#diagnostics" data-device-link="phone" data-symptom-link="screen" aria-label="Оценить ремонт смартфона: разбит экран">Оценить ремонт</a>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <a class="gallery-link" href="img/board.svg" data-caption="Плата смартфона" aria-label="Увеличить изображение: плата смартфона">
+              <img src="img/board.svg" alt="Линейный рисунок платы с микросхемой и дорожками" width="480" height="320" loading="lazy">
+              <span class="gallery-zoom"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span>
+            </a>
+            <figcaption>
+              <h3>Не включается</h3>
+              <p>Проверка аккумулятора и платы</p>
+              <a class="service-link" href="#diagnostics" data-device-link="phone" data-symptom-link="power" aria-label="Оценить ремонт смартфона: не включается">Оценить ремонт</a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Локальная демо-форма. Контактные данные вымышленной мастерской. -->
+    <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="shell contact-layout">
+        <div class="contact-copy">
+          <h2 id="contacts-title">Расскажите, что случилось</h2>
+          <p>Укажите модель устройства, опишите поломку и расскажите, после чего она появилась.</p>
+          <address class="contact-address">
+            <span>Санкт-Петербург</span>
+            <span>Ежедневно с 10:00 до 20:00</span>
+            <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+            <a href="mailto:example@mail.ru">example@mail.ru</a>
+          </address>
+          <p class="demo-note">Режим работы и контакты указаны для примера.</p>
+        </div>
+        <form class="panel contact-form" id="contact-form" method="post">
+          <h3>Заявка на ремонт</h3>
+          <p class="panel-hint" id="form-hint">Демо-форма. Данные остаются в браузере.</p>
+          <div class="contact-fields">
+            <div class="form-field"><label for="contact-name">Имя</label><input id="contact-name" name="name" autocomplete="name" placeholder="Как к вам обращаться" required minlength="2" maxlength="80" aria-describedby="error-name"><span class="field-error" id="error-name"></span></div>
+            <div class="form-field"><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" placeholder="name@example.ru" required maxlength="254" aria-describedby="error-email"><span class="field-error" id="error-email"></span></div>
+            <div class="form-field form-message"><label for="contact-message">Сообщение</label><textarea id="contact-message" name="message" rows="4" placeholder="Например, смартфон разряжается за два часа" required minlength="10" maxlength="2000" aria-describedby="error-message"></textarea><span class="field-error" id="error-message"></span></div>
+          </div>
+          <button class="button button-primary" id="contact-submit" type="submit" disabled>Отправить заявку</button>
+          <p class="form-status" id="form-status" role="status" hidden><svg aria-hidden="true"><use href="#i-check"/></svg> Заявка принята в демонстрационном режиме.</p>
+          <noscript><p>Для проверки формы включите JavaScript.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал и демонстрационные ссылки на соцсети. -->
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <a class="brand" href="#home"><span class="brand-mark"><svg aria-hidden="true"><use href="#i-chip"/></svg></span><span>Чип<span class="brand-accent">Доктор</span></span></a>
+      <p>© 2026 ЧипДоктор. Учебный проект.</p>
+      <div class="footer-contacts">
+        <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+        <a href="mailto:example@mail.ru">example@mail.ru</a>
+      </div>
+      <div class="socials" aria-label="Социальные сети">
+        <a href="https://telegram.org/" target="_blank" rel="noopener noreferrer" aria-label="Telegram, демонстрационная ссылка"><svg aria-hidden="true"><use href="#i-telegram"/></svg></a>
+        <a href="https://vk.com/" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте, демонстрационная ссылка"><svg aria-hidden="true"><use href="#i-vk"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="gallery-dialog" aria-labelledby="gallery-caption">
+    <div class="dialog-layout">
+      <form method="dialog"><button class="dialog-close" aria-label="Закрыть фото" autofocus>×</button></form>
+      <img id="gallery-preview" alt="" width="900" height="600">
+      <div class="dialog-bar">
+        <p><span id="gallery-caption"></span><span id="gallery-position"></span></p>
+        <div class="dialog-nav">
+          <button type="button" data-gallery-step="-1" aria-label="Предыдущая фотография"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+          <button type="button" data-gallery-step="1" aria-label="Следующая фотография"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+        </div>
+      </div>
+      <p class="visually-hidden" id="gallery-announcement" role="status"></p>
+    </div>
+  </dialog>
+</body>
+</html>
